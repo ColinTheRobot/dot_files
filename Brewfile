@@ -15,8 +15,6 @@ brew "uv"
 cask "1password"
 cask "claude-code"
 cask "google-chrome"
-cask "visual-studio-code"
 cask "obsidian"
 
-cask "font-fira-code"
 cask "font-jetbrains-mono-nerd-font"

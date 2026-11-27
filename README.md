@@ -85,7 +85,7 @@ language's setup never installs anything on this machine. `install.sh --lang
 
 | Layer | Java | Ruby |
 |---|---|---|
-| Homebrew | `langs/java/Brewfile`: openjdk, maven, mysql | `langs/ruby/Brewfile`: rbenv, ruby-build, postgres, redis, … |
+| Homebrew | `langs/java/Brewfile`: openjdk, maven, mysql | `langs/ruby/Brewfile`: rbenv, ruby-build, libyaml |
 | Install | `langs/java/install.sh`: SDKMAN and this machine's [JDKs](#java-versions) | `langs/ruby/install.sh`: rbenv `RUBY_VERSIONS`, plus bundler and ruby-lsp for each |
 | Shell | `~/.config/zsh/langs/java.zsh`: openjdk `PATH`, SDKMAN, `spring` | `~/.config/zsh/langs/ruby.zsh`: rbenv, `ulimit`, `run_modified_specs` |
 | Neovim | `plugins/lang/java.lua` (nvim-jdtls, nvim-dap), `ftplugin/java.lua`; Mason installs jdtls and lemminx | `plugins/lang/ruby.lua` (vim-rails), `ftplugin/ruby.lua`, `after/lsp/ruby_lsp.lua` |

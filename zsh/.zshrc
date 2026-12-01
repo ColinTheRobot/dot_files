@@ -47,3 +47,16 @@ if [[ -r ~/.config/dotfiles/langs ]]; then
   done
   unset lang
 fi
+
+cdpath=(~/flatpay)
+
+fp() {
+  if [[ -n $1 ]]; then
+    cd ~/flatpay/$1
+  else
+    local repo
+    repo=$(print -l ~/flatpay/*(/:t) | fzf --height=40% --reverse) && cd ~/flatpay/$repo
+  fi
+}
+_fp() { _files -/ -W ~/flatpay }
+compdef _fp fp
